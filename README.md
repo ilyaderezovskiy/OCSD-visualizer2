@@ -1,70 +1,136 @@
-# Getting Started with Create React App
+# Object-Centric Sankey Diagram Visualizer (OCSD)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**OCSD Visualizer** is a web-based tool for visualizing and exploring object-centric processes using **Object-Centric Sankey Diagrams (OCSD)**.
 
-## Available Scripts
+Unlike conventional process visualizations, which typically focus on the sequence of activities or aggregate flows, OCSD provides a way to explore interactions between individual object instances, their lifecycles, and relationships across process events.
 
-In the project directory, you can run:
+The application implements an extension of the Sankey diagram visual grammar, combining flow-based process representation with object-centric information and interactive exploration mechanisms.
 
-### `npm start`
+**Live Demo:** [OCSD Visualizer](https://ilyaderezovskiy.github.io/OCSD-visualizer2/)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**Repository:** [ilyaderezovskiy/OCSD-visualizer2](https://github.com/ilyaderezovskiy/OCSD-visualizer2)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Key Features
 
-### `npm test`
+- **Object-Centric Process Visualization** — represents process events as composite nodes organized into columns, with object types arranged in rows.
+- **Object Lifecycle Exploration** — enables tracing individual object instances throughout the process and examining their participation in different events.
+- **Object-to-Object Relationships** — supports exploration of relationships between objects participating in the same process events.
+- **Interactive Object Selection** — allows users to highlight objects and their related instances across the visualization.
+- **Flow Analysis** — visualizes the movement of object instances between events, with flow widths representing the number of unique objects.
+- **Temporal Analysis** — provides a time-aware representation of process events and flows, allowing users to investigate process durations and temporal characteristics.
+- **Coordinated Visualizations** — combines the main process diagram with additional views to support the exploration of object relationships and process characteristics.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Visualization Approach
 
-### `npm run build`
+OCSD extends the traditional Sankey diagram paradigm to support object-centric process data.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The visualization is based on three main elements:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. **Events** — process activities represented as columns. Each event is displayed as a composite node containing sub-nodes corresponding to the object types involved in that event.
+2. **Objects** — individual object instances grouped by their types and represented within the corresponding event nodes.
+3. **Flows** — connections between events representing the movement of object instances throughout the process.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+This approach makes it possible to examine both the overall process structure and the behavior of individual objects.
 
-### `npm run eject`
+In contrast to conventional Sankey diagrams, flow widths in OCSD represent the number of unique object instances and do not necessarily obey the flow conservation principle between consecutive events.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Technology Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The application is built using the following technologies:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **React 18** — frontend application framework.
+- **JavaScript** — application logic.
+- **D3.js 7** — data-driven visualization.
+- **D3-Sankey** — Sankey layout and flow generation.
+- **Material UI** — user interface components.
+- **PapaParse** — CSV data parsing.
+- **React Router** — application routing.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Getting Started
 
-## Learn More
+### Prerequisites
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Make sure you have the following installed:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- [Node.js](https://nodejs.org/) (with npm)
+- [Git](https://git-scm.com/)
 
-### Code Splitting
+### Installation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Clone the repository:
 
-### Analyzing the Bundle Size
+```bash
+git clone https://github.com/ilyaderezovskiy/OCSD-visualizer2.git
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Navigate to the project directory:
 
-### Making a Progressive Web App
+```bash
+cd OCSD-visualizer2
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Install dependencies:
 
-### Advanced Configuration
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Running the Application
 
-### Deployment
+Start the development server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+npm start
+```
 
-### `npm run build` fails to minify
+The application will be available at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```text
+http://localhost:3000
+```
+
+The development server automatically reloads the application when source files are modified.
+
+### Building for Production
+
+To create an optimized production build, run:
+
+```bash
+npm run build
+```
+
+The generated application will be placed in the `build/` directory.
+
+## Project Structure
+
+```text
+OCSD-visualizer2/
+├── public/                 # Static public assets
+├── src/
+│   ├── components/         # Reusable UI components
+│   ├── pages/              # Application pages
+│   ├── App.js              # Main application component
+│   └── ...
+├── data/                   # Process data
+├── static/                 # Static resources
+├── User_study/             # User study materials
+├── build/                  # Production build
+├── package.json            # Dependencies and scripts
+└── README.md
+```
+
+## Research Context
+
+Object-Centric Sankey Diagrams are designed to address the limitations of traditional process visualization techniques when dealing with processes involving multiple interacting object types.
+
+In object-centric processes, a single event can involve several objects of different types, while individual objects can participate in multiple events and have interconnected lifecycles.
+
+OCSD combines the familiar flow-based representation of Sankey diagrams with mechanisms for identifying, tracing, and investigating individual object instances and their relationships.
+
+The visualizer serves as an implementation of this approach and provides an interactive environment for studying object-centric process structures.
+
+## License
+
+No license has been specified for this repository yet.
+
+If you intend to distribute or reuse the project, consider adding an appropriate open-source license.
