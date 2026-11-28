@@ -25,7 +25,7 @@
     "save-svg-as-png": "^1.4.17",
     "web-vitals": "^2.1.4"
   },
-  "homepage": "https://ilyaderezovskiy.github.io/OCSD-visualizer",
+  "homepage": "https://ilyaderezovskiy.github.io/OCSD-visualizer2",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
