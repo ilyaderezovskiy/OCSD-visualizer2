@@ -6,9 +6,10 @@ Unlike conventional process visualizations, which typically focus on the sequenc
 
 The application implements an extension of the Sankey diagram visual grammar, combining flow-based process representation with object-centric information and interactive exploration mechanisms.
 
-**Live Demo:** [OCSD Visualizer](https://ilyaderezovskiy.github.io/OCSD-visualizer2/)
+**Interactive Demo:** [OCSD Visualizer](https://ilyaderezovskiy.github.io/OCSD-visualizer2/)
 
-**Repository:** [ilyaderezovskiy/OCSD-visualizer2](https://github.com/ilyaderezovskiy/OCSD-visualizer2)
+**Video demonstration:** [Link to the video](https://drive.google.com/file/d/1chtoysBdvb4NNYe-iLoa_QTP6W-vVXVL/view?usp=sharing )
+
 
 ## Key Features
 
